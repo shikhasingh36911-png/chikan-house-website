@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chikan House | Chikankari Boutique, Civil Lines, Prayagraj</title>
+  <meta name="description" content="Chikan House offers Chikankari clothing, kurtis, dresses, handbags and fashion accessories in Civil Lines, Prayagraj.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--ivory:#faf7f2;--cream:#f2eae0;--maroon:#6b1d2f;--maroon-dark:#43101c;--gold:#b08d4e;--gold-light:#d8b878;--ink:#231917;--muted:#6a5b55;--line:#e4d9c8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Plus Jakarta Sans",sans-serif;color:var(--ink);background:var(--ivory);line-height:1.65}img{display:block;width:100%;height:100%;object-fit:cover}
+    h1,h2,h3{margin:0 0 .7rem;font-family:"Cormorant Garamond",serif;line-height:1.12}h1{font-size:clamp(2.7rem,6vw,5rem)}h2{font-size:clamp(2.2rem,4vw,3.4rem)}p{margin:0 0 1rem;color:var(--muted)}a{color:inherit;text-decoration:none}.container{width:min(1180px,calc(100% - 40px));margin:auto}.section{padding:84px 0}.alt{background:var(--cream)}
+    .topbar{position:sticky;top:0;z-index:20;border-top:3px solid var(--maroon);border-bottom:1px solid var(--line);background:rgba(250,247,242,.96);backdrop-filter:blur(10px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;flex-direction:column}.brand strong{font-family:"Cormorant Garamond",serif;font-size:1.75rem;line-height:1;color:var(--maroon)}.brand small{margin-top:4px;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-size:.68rem}.nav-links{display:flex;gap:28px}.nav-links a{font-size:.92rem;font-weight:600}.menu{display:none;border:1px solid var(--line);background:white;border-radius:6px;padding:10px 12px}
+    .hero{padding:58px 0 88px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}.eyebrow{color:var(--maroon);font-size:.78rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.hero-lead{max-width:600px;font-size:1.08rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border:1px solid var(--maroon);border-radius:6px;background:var(--maroon);color:white;font-size:.92rem;font-weight:600}.btn.outline{background:transparent;color:var(--maroon)}.hours{display:flex;gap:28px;padding-top:20px;border-top:1px solid var(--line);font-size:.88rem}.hours strong{display:block;color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}
+    .hero-images{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.photo{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--cream);box-shadow:0 14px 34px rgba(52,14,23,.09)}.hero-main{aspect-ratio:4/5}.hero-side{aspect-ratio:4/5;margin-top:70px}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}.about-images{display:grid;gap:12px}.wide{aspect-ratio:16/10}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{aspect-ratio:4/3}.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.card{padding:18px;border:1px solid var(--line);border-left:3px solid var(--maroon);border-radius:8px;background:white}.card h3{color:var(--maroon);font-size:1.25rem}.card p{margin:0;font-size:.9rem}
+    .section-head{text-align:center;max-width:700px;margin:0 auto 44px}.section-head h2{margin-bottom:10px}.section-head:after{content:"";display:block;width:64px;height:2px;margin:18px auto 0;background:linear-gradient(90deg,var(--maroon),var(--gold))}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{overflow:hidden;border:1px solid var(--line);border-bottom:3px solid var(--gold);border-radius:12px;background:white}.product-media{aspect-ratio:4/5}.product-body{padding:18px}.product h3{color:var(--maroon-dark);font-size:1.35rem}.product p{font-size:.9rem}
+    .filters{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:28px}.filter{border:1px solid var(--line);border-radius:999px;background:white;padding:8px 16px;color:var(--muted);cursor:pointer}.filter.active{background:var(--maroon);border-color:var(--maroon);color:white}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.gallery-item{position:relative;aspect-ratio:1;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:0;cursor:pointer;background:var(--cream)}.gallery-item.hidden{display:none}.caption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(46,10,19,.85));color:white;font-size:.82rem;text-align:left}
+    .contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}.panel{border:1px solid var(--line);border-radius:12px;background:white;padding:28px}.panel h3{color:var(--maroon-dark)}.contact-block+.contact-block{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}.contact-block a{color:var(--maroon);font-weight:600}.hours-list{list-style:none;padding:0;margin:0}.hours-list li{display:flex;justify-content:space-between;padding:5px 8px}.hours-list li.today{background:rgba(107,29,47,.08);font-weight:700}.action-panel{display:flex;flex-direction:column;justify-content:center;background:linear-gradient(155deg,var(--maroon),var(--maroon-dark));color:white}.action-panel h3{color:var(--gold-light);font-size:1.7rem}.action-panel p{color:rgba(255,255,255,.82)}.action-panel .btn{width:100%;margin-top:10px}.action-panel .outline{border-color:var(--gold-light);color:white}
+    footer{background:#2e0a13;color:white;padding:54px 0 24px;border-top:3px solid var(--gold)}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}.footer-grid h3{color:var(--gold-light)}footer p,footer a{color:rgba(255,255,255,.72);font-size:.88rem}.footer-links{display:grid;gap:8px}.footer-bottom{display:flex;justify-content:space-between;margin-top:36px;padding-top:20px;border-top:1px solid rgba(216,184,120,.22)}
+    .lightbox{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(24,9,13,.94)}.lightbox.hidden{display:none}.lightbox img{width:auto;max-width:90vw;height:auto;max-height:82vh;border-radius:8px}.lb-close{position:absolute;top:18px;right:18px;border:1px solid var(--gold-light);border-radius:50%;width:44px;height:44px;background:var(--maroon-dark);color:white;font-size:1.5rem}.lb-nav{position:absolute;top:50%;border:1px solid var(--gold-light);border-radius:50%;width:44px;height:44px;background:var(--maroon-dark);color:white}.lb-prev{left:18px}.lb-next{right:18px}.lb-caption{position:absolute;bottom:18px;color:white}
+    @media(max-width:900px){.nav-links{display:none}.menu{display:block}.hero-grid,.split,.contact-grid{grid-template-columns:1fr}.hero-images{margin-top:10px}.grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:620px){.container{width:min(100% - 28px,1180px)}.section{padding:64px 0}.hero{padding-top:36px}.hero-images{grid-template-columns:1fr}.hero-side{display:none}.cards,.grid,.gallery,.footer-grid{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.hours{flex-direction:column;gap:10px}.footer-bottom{flex-direction:column}.gallery{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home"><strong>Chikan House</strong><small>Civil Lines, Prayagraj</small></a>
+      <nav class="nav-links" aria-label="Main navigation"><a href="#about">About</a><a href="#collections">Collections</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+      <a class="menu btn" href="https://wa.me/919889087865" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">33/2A, Tashkent Marg · Civil Lines</p>
+          <h1>Royal Chikankari Craftsmanship &amp; Boutique Style</h1>
+          <p class="hero-lead">A fashion boutique in Civil Lines, Prayagraj offering curated Chikankari clothing, kurtis, dresses, handbags and fashion accessories.</p>
+          <div class="actions"><a class="btn" href="#collections">Explore Collection</a><a class="btn outline" href="https://wa.me/919889087865" target="_blank" rel="noopener">Inquire on WhatsApp</a></div>
+          <div class="hours"><div><strong>Boutique Hours</strong>Mon–Sat: 12 PM–8 PM<br>Sunday: Closed</div><div><strong>Location</strong>Civil Lines, Prayagraj</div></div>
+        </div>
+        <div class="hero-images">
+          <figure class="photo hero-main"><img src="images/clothing/white-chikankari-suit-dupatta.jpg" alt="Chikankari suit with embroidered dupatta"></figure>
+          <figure class="photo hero-side"><img src="images/clothing/peach-georgette-kurti.jpg" alt="Peach georgette Chikankari kurti"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container split">
+        <div class="about-images">
+          <figure class="photo wide"><img src="images/store/store-exterior-night.jpg" alt="Chikan House storefront at night"></figure>
+          <div class="tiles"><figure class="photo tile"><img src="images/store/store-interior-shelves.jpg" alt="Chikan House interior"></figure><figure class="photo tile"><img src="images/store/store-window-mannequins.jpg" alt="Boutique window display"></figure></div>
+        </div>
+        <div>
+          <p class="eyebrow">About the Boutique</p>
+          <h2>A Destination for Chikankari &amp; Boutique Fashion</h2>
+          <p>Located on Tashkent Marg in Civil Lines, Chikan House brings together Lucknowi Chikankari apparel and complementary fashion pieces in one welcoming boutique.</p>
+          <p>Explore embroidered kurtis, flared dresses, kaftans, printed kurtas, structured handbags and fashion accessories for everyday and festive occasions.</p>
+          <div class="cards"><div class="card"><h3>Boutique Offerings</h3><p>Kurtis, dresses, ethnic wear, handbags and accessories.</p></div><div class="card"><h3>Visit Us</h3><p>Monday–Saturday, 12 PM–8 PM. Closed Sunday.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Boutique Categories</p><h2>Our Collections</h2><p>Signature fashion categories curated at Chikan House.</p></div>
+        <div class="grid">
+          <article class="product"><div class="photo product-media"><img src="images/clothing/pink-chikankari-kurti.jpg" alt="Pink Chikankari kurti"></div><div class="product-body"><h3>Chikankari Kurtis</h3><p>Embroidery on soft cotton and georgette in straight and flared silhouettes.</p></div></article>
+          <article class="product"><div class="photo product-media"><img src="images/clothing/black-embroidered-kaftan.jpg" alt="Black embroidered kaftan"></div><div class="product-body"><h3>Dresses &amp; Kaftans</h3><p>Flowing festive and contemporary styles blending classic craft.</p></div></article>
+          <article class="product"><div class="photo product-media"><img src="images/clothing/blue-embroidered-anarkali.jpg" alt="Blue embroidered dress"></div><div class="product-body"><h3>Ethnic Wear</h3><p>Anarkalis, suit-dupatta sets and printed kurtas for every occasion.</p></div></article>
+          <article class="product"><div class="photo product-media"><img src="images/handbags/handbag-blush-chevron.jpg" alt="Blush handbag"></div><div class="product-body"><h3>Handbags</h3><p>Top-handle bags, shoulder bags and spacious everyday totes.</p></div></article>
+          <article class="product"><div class="photo product-media"><img src="images/handbags/handbag-white-flap-clutch.jpg" alt="White flap clutch"></div><div class="product-body"><h3>Fashion Accessories</h3><p>Clutches and statement accents for ethnic and contemporary looks.</p></div></article>
+          <article class="product"><div class="photo product-media"><img src="images/other/chikan-house-signage.jpg" alt="Chikan House signage"></div><div class="product-body"><h3>Visit the Store</h3><p>Discover new arrivals and view the complete collection in Civil Lines.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="gallery">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Boutique Showcase</p><h2>Photo Gallery</h2><p>Explore clothing, store displays and accessories from Chikan House.</p></div>
+        <div class="filters" aria-label="Gallery filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="store">Store</button><button class="filter" data-filter="clothing">Clothing</button><button class="filter" data-filter="handbags">Handbags</button><button class="filter" data-filter="other">Other</button></div>
+        <div class="gallery" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Visit or Reach Out</p><h2>Contact Chikan House</h2></div>
+        <div class="contact-grid">
+          <div class="panel">
+            <div class="contact-block"><h3>Boutique Address</h3><p>33/2A, Tashkent Marg, Civil Lines,<br>Prayagraj, Uttar Pradesh 211001</p></div>
+            <div class="contact-block"><h3>Opening Hours</h3><ul class="hours-list"><li data-day="Monday"><span>Monday</span><span>12 PM–8 PM</span></li><li data-day="Tuesday"><span>Tuesday</span><span>12 PM–8 PM</span></li><li data-day="Wednesday"><span>Wednesday</span><span>12 PM–8 PM</span></li><li data-day="Thursday"><span>Thursday</span><span>12 PM–8 PM</span></li><li data-day="Friday"><span>Friday</span><span>12 PM–8 PM</span></li><li data-day="Saturday"><span>Saturday</span><span>12 PM–8 PM</span></li><li data-day="Sunday"><span>Sunday</span><span>Closed</span></li></ul></div>
+            <div class="contact-block"><h3>Direct Contact</h3><p>Phone: <a href="tel:+919889087865">+91 98890 87865</a><br>Email: <a href="mailto:addy.ansari6185@gmail.com">addy.ansari6185@gmail.com</a></p></div>
+          </div>
+          <div class="panel action-panel"><h3>Get in Touch Instantly</h3><p>Message us for product inquiries, store directions or holiday timings.</p><a class="btn" href="tel:+919889087865">Call +91 98890 87865</a><a class="btn outline" href="https://wa.me/919889087865" target="_blank" rel="noopener">Message on WhatsApp</a><a class="btn outline" href="https://share.google/gTtRw4dKUq4YJ3O7x" target="_blank" rel="noopener">Open Google Location</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><div class="footer-grid"><div><h3>Chikan House</h3><p>Fashion boutique specialising in Chikankari clothing, dresses, handbags and fashion accessories.</p></div><div><h3>Navigation</h3><div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#collections">Collections</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></div><div><h3>Contact</h3><div class="footer-links"><a href="tel:+919889087865">+91 98890 87865</a><a href="mailto:addy.ansari6185@gmail.com">Email Us</a><a href="https://wa.me/919889087865">WhatsApp</a></div></div></div><div class="footer-bottom"><p>© <span id="year"></span> Chikan House</p><p>Mon–Sat: 12 PM–8 PM · Sunday: Closed</p></div></div></footer>
+
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true"><button class="lb-close" id="lbClose" aria-label="Close">×</button><button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button><img id="lbImg" alt=""><p class="lb-caption" id="lbCaption"></p><button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button></div>
+  <script src="images-manifest.js"></script>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const manifest=window.CHIKAN_HOUSE_IMAGES||{};
+    const groups=[['store',manifest.store||[]],['clothing',manifest.clothing||[]],['handbags',manifest.handbags||[]],['other',manifest.other||[]]];
+    const grid=document.getElementById('galleryGrid');
+    const entries=[];
+    groups.forEach(([category,files])=>files.forEach((src,i)=>entries.push({category,src,label:category[0].toUpperCase()+category.slice(1)+' '+(i+1)})));
+    entries.forEach(entry=>{
+      const btn=document.createElement('button');btn.type='button';btn.className='gallery-item';btn.dataset.category=entry.category;btn.dataset.caption=entry.label;
+      const img=document.createElement('img');img.src=encodeURI(entry.src);img.alt=entry.label;img.loading='lazy';
+      const caption=document.createElement('span');caption.className='caption';caption.textContent=entry.label;
+      btn.append(img,caption);grid.append(btn);
+    });
+    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===btn));document.querySelectorAll('.gallery-item').forEach(item=>item.classList.toggle('hidden',btn.dataset.filter!=='all'&&item.dataset.category!==btn.dataset.filter));}));
+    const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCaption=document.getElementById('lbCaption');let index=0;
+    function visible(){return [...document.querySelectorAll('.gallery-item:not(.hidden)')]}function show(i){const items=visible();if(!items.length)return;index=(i+items.length)%items.length;const img=items[index].querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;lbCaption.textContent=items[index].dataset.caption}
+    grid.addEventListener('click',e=>{const item=e.target.closest('.gallery-item');if(!item)return;show(visible().indexOf(item));lb.classList.remove('hidden')});
+    document.getElementById('lbClose').onclick=()=>lb.classList.add('hidden');document.getElementById('lbPrev').onclick=()=>show(index-1);document.getElementById('lbNext').onclick=()=>show(index+1);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.add('hidden');if(!lb.classList.contains('hidden')&&e.key==='ArrowLeft')show(index-1);if(!lb.classList.contains('hidden')&&e.key==='ArrowRight')show(index+1)});
+  </script>
+</body>
+</html>
